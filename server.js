@@ -279,7 +279,7 @@ const MODEL_MAPPING = Object.freeze({
     'google/gemma-4-31b-it',
 
   'google-light':
-    'moonshotai/Kimi-K3.1-Pro' // legacy client alias
+    'moonshotai/kimi-k3.1-pro' // legacy client alias
 });
 
 // ===========================================================================
