@@ -10,7 +10,7 @@
   "dependencies": {
     "express": "^5.3.0",
     "cors": "^2.8.6",
-    "axios": "^1.20.0"
+    "axios": "^1.23.0"
   },
   "engines": {
     "node": ">=20.0.0"
