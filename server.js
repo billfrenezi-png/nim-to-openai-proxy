@@ -258,7 +258,7 @@ const MODEL_MAPPING = Object.freeze({
     'z-ai/glm-5.3-flash',
 
   'gpt-4-turbo':
-    'z-ai/glm-5.3-flash', // legacy client alias
+    'stepfun-ai/step-5-preview', // legacy client alias
 
   'deepseek-v4.1-flash':
     'deepseek-ai/deepseek-v4.1-flash',
