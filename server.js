@@ -273,7 +273,7 @@ const MODEL_MAPPING = Object.freeze({
     'mistralai/mistral-nemotron',
 
   'mistral-nemo':
-    'mistralai/mistral-nemotron', // legacy client alias
+    'thinkingmachines/inkling-2-small', // legacy client alias
 
   'gemma-4-31b':
     'google/gemma-4-31b-it',
